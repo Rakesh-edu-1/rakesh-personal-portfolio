@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rakesh Bavigadda — Frontend Developer & AI Enthusiast</title>
+  <meta name="description"
+    content="Portfolio of Bavigadda Rakesh Reddy — Frontend Developer, Customer Support Professional, and AI Enthusiast based in Bengaluru.">
+  <meta name="keywords" content="Rakesh Bavigadda, Frontend Developer, Portfolio, AI, Prompt Engineering">
+  <meta property="og:title" content="Rakesh Bavigadda — Portfolio">
+  <meta property="og:description" content="Frontend Developer & AI Enthusiast. Explore my work and projects.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader"></div>
+  </div>
+
+  <!-- 3D Background -->
+  <div id="hero-3d-bg"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo"><img src="assets/logo.png" alt="RB"> RB</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact" class="nav-cta">Contact Me</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">&times;</button>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#experience" class="mobile-link">Experience</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#certifications" class="mobile-link">Certifications</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-3d-overlay" id="hero3dOverlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <span class="hero-tag">👋 Hello, I'm</span>
+          <h1><span class="gradient-text">Rakesh Bavigadda</span></h1>
+          <div class="typed-wrapper">
+            <span class="typed-prefix">&gt;&nbsp;</span>
+            <span id="typed-text"></span>
+            <span class="typed-cursor">|</span>
+          </div>
+          <p class="hero-desc">Final-year B.Sc Computer Science student with hands-on experience in customer support and
+            frontend development. Skilled in Python, SQL, and Generative AI with AWS certification in Prompt
+            Engineering.</p>
+          <div class="hero-btns">
+            <a href="#contact" class="btn-primary"><i class="fas fa-paper-plane"></i> Let's Connect</a>
+            <a href="https://www.linkedin.com/in/rakesh-bavigadda/" target="_blank" class="btn-secondary"><i
+                class="fab fa-linkedin"></i> LinkedIn</a>
+          </div>
+          <div class="social-links">
+            <a href="mailto:bavigadda.rakesh@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/rakesh-bavigadda/" target="_blank" aria-label="LinkedIn"><i
+                class="fab fa-linkedin-in"></i></a>
+            <a href="tel:+917815965623" aria-label="Phone"><i class="fas fa-phone"></i></a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <div class="hero-image">
+            <img src="assets/rakesh.jpg" alt="Rakesh Bavigadda" id="heroPhoto">
+          </div>
+          <div class="hero-float-badge b1"><span class="badge-icon">🎓</span> AWS Certified</div>
+          <div class="hero-float-badge b2"><span class="badge-icon">💻</span> Frontend Dev</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// about me</span>
+        <h2>Know Me Better</h2>
+        <p>A passionate learner building skills at the intersection of technology, AI, and customer experience.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm <span class="highlight">Bavigadda Rakesh Reddy</span>, a final-year B.Sc Computer Science student based
+            in <span class="highlight">Bengaluru, India</span>. My journey spans from providing world-class customer
+            support at Sutherland Global Services to developing responsive web pages as a Frontend Development Intern.
+          </p>
+          <p>I'm deeply fascinated by <span class="highlight">Generative AI and Prompt Engineering</span> — I hold an
+            AWS certification in Prompt Engineering and continuously explore how AI can transform everyday workflows. I
+            believe in combining technical skills with strong communication to create impactful solutions.</p>
+          <p>When I'm not coding, you'll find me learning about new AI tools, sharpening my problem-solving skills, or
+            collaborating with fellow developers on creative projects.</p>
+          <div class="stats-row">
+            <div class="stat-card reveal reveal-delay-1">
+              <div class="stat-number" data-count="2">0</div>
+              <div class="stat-label">Internships</div>
+            </div>
+            <div class="stat-card reveal reveal-delay-2">
+              <div class="stat-number" data-count="5">0</div>
+              <div class="stat-label">Certifications</div>
+            </div>
+            <div class="stat-card reveal reveal-delay-3">
+              <div class="stat-number" data-count="95">0</div>
+              <div class="stat-label">% CSAT Score</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-image-side reveal">
+          <div class="about-photo">
+            <img src="assets/rakesh.jpg" alt="Rakesh Bavigadda">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// skills</span>
+        <h2>Skills & Technologies</h2>
+        <p>Tools and technologies I work with to bring ideas to life.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category reveal reveal-delay-1">
+          <div class="skill-category-icon">💻</div>
+          <h3>Programming & Web</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-category reveal reveal-delay-2">
+          <div class="skill-category-icon">🤖</div>
+          <h3>AI & Emerging Tech</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Generative AI</span>
+            <span class="skill-tag">Prompt Engineering</span>
+            <span class="skill-tag">LLMs & APIs</span>
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">Vibe Coding</span>
+          </div>
+        </div>
+        <div class="skill-category reveal reveal-delay-3">
+          <div class="skill-category-icon">🗣️</div>
+          <h3>Soft Skills & Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Communication</span>
+            <span class="skill-tag">Active Listening</span>
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Team Collaboration</span>
+            <span class="skill-tag">English</span>
+            <span class="skill-tag">Hindi</span>
+            <span class="skill-tag">Telugu</span>
+            <span class="skill-tag">Kannada</span>
+          </div>
+        </div>
+        <div class="skill-category reveal reveal-delay-4">
+          <div class="skill-category-icon">🛠️</div>
+          <h3>Tools & Platforms</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">CRM Tools</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Git & GitHub</span>
+            <span class="skill-tag">Responsive Design</span>
+            <span class="skill-tag">REST APIs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// experience</span>
+        <h2>Work Experience</h2>
+        <p>Professional roles that shaped my career journey.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jan 2026 — Feb 2026 · Chennai</div>
+          <div class="timeline-card">
+            <h3>Customer Support Associate</h3>
+            <div class="company">Sutherland Global Services (via Prompt Personnel)</div>
+            <ul>
+              <li>Handled 40+ daily inbound calls for international clients, resolving queries on billing, service, and
+                technical issues</li>
+              <li>Maintained 95% CSAT and adhered to &lt;3% AHT variance through active listening and first-call
+                resolution</li>
+              <li>Documented all interactions in CRM tools, ensuring 100% process compliance and data accuracy</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Frontend Development Intern</div>
+          <div class="timeline-card">
+            <h3>Frontend Development Intern</h3>
+            <div class="company">Scholars Minds</div>
+            <ul>
+              <li>Developed 2 responsive web pages using HTML, CSS, and JavaScript, improving page load time by 20%</li>
+              <li>Applied problem-solving abilities to technical development tasks and collaborated with team members
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// projects</span>
+        <h2>Featured Projects</h2>
+        <p>Real-world projects that demonstrate my skills.</p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-thumb">
+            <div class="project-thumb-overlay">🌐</div>
+          </div>
+          <div class="project-body">
+            <h3>Personal Portfolio Website</h3>
+            <p>A premium, responsive portfolio built from scratch with modern CSS animations, glassmorphism design,
+              particle backgrounds, and scroll-triggered reveals.</p>
+            <div class="project-tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="live"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="#"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-thumb">
+            <div class="project-thumb-overlay">🤖</div>
+          </div>
+          <div class="project-body">
+            <h3>AI Prompt Library</h3>
+            <p>A curated collection of optimized prompts for various AI use cases — content creation, coding assistance,
+              data analysis, and creative writing.</p>
+            <div class="project-tags">
+              <span>Prompt Engineering</span><span>Generative AI</span><span>LLMs</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal reveal-delay-3">
+          <div class="project-thumb">
+            <div class="project-thumb-overlay">📊</div>
+          </div>
+          <div class="project-body">
+            <h3>Customer Insights Dashboard</h3>
+            <p>A responsive dashboard concept for visualizing customer support metrics — CSAT scores, call volumes,
+              resolution rates, and AHT tracking.</p>
+            <div class="project-tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Charts</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// certifications</span>
+        <h2>Certifications</h2>
+        <p>Credentials that validate my expertise.</p>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card reveal reveal-delay-1">
+          <div class="cert-icon">☁️</div>
+          <div class="cert-info">
+            <h4>Essentials of Prompt Engineering</h4>
+            <p>Amazon Web Services (AWS)</p>
+          </div>
+        </div>
+        <div class="cert-card reveal reveal-delay-2">
+          <div class="cert-icon">🤖</div>
+          <div class="cert-info">
+            <h4>Introduction to Generative AI</h4>
+            <p>Specialized training in AI Evolution and LLMs</p>
+          </div>
+        </div>
+        <div class="cert-card reveal reveal-delay-3">
+          <div class="cert-icon">💻</div>
+          <div class="cert-info">
+            <h4>Frontend Developer</h4>
+            <p>Scholars Minds</p>
+          </div>
+        </div>
+        <div class="cert-card reveal reveal-delay-1">
+          <div class="cert-icon">📞</div>
+          <div class="cert-info">
+            <h4>Customer Support Associate</h4>
+            <p>Sutherland Global Services</p>
+          </div>
+        </div>
+        <div class="cert-card reveal reveal-delay-2">
+          <div class="cert-icon">🐍</div>
+          <div class="cert-info">
+            <h4>AI and Python for Beginners</h4>
+            <p>Foundational data science and programming</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// education</span>
+        <h2>Education</h2>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card reveal reveal-delay-1">
+          <div>
+            <h4>B.Sc Computers & Science</h4>
+            <div class="school">S.D.H.R Degree College — Pursuing Final Year</div>
+          </div>
+          <div class="edu-meta">
+            <div class="date">06/2023 — 05/2026</div>
+            <div class="location">📍 Tirupathi</div>
+          </div>
+        </div>
+        <div class="edu-card reveal reveal-delay-2">
+          <div>
+            <h4>Intermediate</h4>
+            <div class="school">Dr. Jyothirmayi Memorial Junior College</div>
+          </div>
+          <div class="edu-meta">
+            <div class="date">06/2021 — 04/2023</div>
+            <div class="location">📍 Adoni</div>
+          </div>
+        </div>
+        <div class="edu-card reveal reveal-delay-3">
+          <div>
+            <h4>SSC</h4>
+            <div class="school">Sree Saraswathi Shishumandir High School</div>
+          </div>
+          <div class="edu-meta">
+            <div class="date">06/2020 — 03/2021</div>
+            <div class="location">📍 Kurnool</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// contact</span>
+        <h2>Get In Touch</h2>
+        <p>Have a question or want to work together? Let's talk!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Let's Build Something Together</h3>
+          <p>I'm currently looking for opportunities in Customer Support and Frontend Development. Feel free to reach
+            out!</p>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📧</div>
+            <div>
+              <span>Email</span>
+              <strong>bavigadda.rakesh@gmail.com</strong>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📱</div>
+            <div>
+              <span>Phone</span>
+              <strong>+91 7815965623</strong>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📍</div>
+            <div>
+              <span>Location</span>
+              <strong>Bengaluru, India</strong>
+            </div>
+          </div>
+          <div class="social-links" style="margin-top: 24px;">
+            <a href="mailto:bavigadda.rakesh@gmail.com"><i class="fas fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/rakesh-bavigadda/" target="_blank"><i
+                class="fab fa-linkedin-in"></i></a>
+            <a href="tel:+917815965623"><i class="fas fa-phone"></i></a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="219ce13a-2598-4e5e-8219-03862b1bc67e">
+          <input type="hidden" name="subject" value="New Contact from Portfolio">
+          <input type="hidden" name="from_name" value="Portfolio Contact Form">
+          <input type="checkbox" name="botcheck" class="hidden" style="display:none">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="topic">
+              <option value="">Select a topic</option>
+              <option value="Job Opportunity">Job Opportunity</option>
+              <option value="Freelance Project">Freelance Project</option>
+              <option value="Collaboration">Collaboration</option>
+              <option value="General">General Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project or opportunity..."
+              required></textarea>
+          </div>
+          <button type="submit" class="form-submit" id="submitBtn"><i class="fas fa-paper-plane"></i> Send
+            Message</button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">Rakesh Bavigadda</div>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-copy">&copy; 2026 Rakesh Bavigadda. Built with ❤️ and clean code.</div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
